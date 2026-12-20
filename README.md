@@ -120,6 +120,7 @@ More info: https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/opt-out-IDE.
 | App name | Description | Link |
 | :----------- | :----------- | :----------- |
 | `noScribe` | Use Whisper and pyannote locally to transcribe and perform diarization on your meetings | Github - [noScribe](https://github.com/kaixxx/noScribe) |
+| `ReMynd` | macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support | External Site - [ReMynd](https://remyndai.com/) |
 
 <br />
 
